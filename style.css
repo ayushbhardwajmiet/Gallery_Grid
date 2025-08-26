@@ -40,15 +40,6 @@ align-items: center;
 }
 
 
-
-#GRID_MAIN_SECTION_PART_1 img
-{
-    width: 100%;
-    height: 95%;
-}
-
-
-
 #GRID_MAIN_SECTION_PART_2
 {
 height: 78%;
@@ -179,11 +170,10 @@ body
 
 
 #GRID_MAIN_SECTION{
-height: auto;
+height: 90vh;
 width: 80%;
 display: flex;
 flex-direction: column;
-justify-content: start;
 align-items: center; 
 color: white;
 font-size: 4vw;
@@ -195,27 +185,21 @@ border-radius: 10px;
 
 #GRID_MAIN_SECTION_PART_1{
 
-height: 10vh;
+height: 10%;
 width: 100%;
 display: flex;
 justify-content: center;
 align-items: center;
+font-size: 7vw;
 
 }
 
-
-
-#GRID_MAIN_SECTION_PART_1 img
-{
-    width: 100%;
-    height: 95%;
-}
 
 
 
 #GRID_MAIN_SECTION_PART_2
 {
-height: 80vh;
+height: 90%;
 width: 95%;
 display: flex;
 flex-direction: column;
@@ -234,31 +218,21 @@ align-items: center;
 }
 
 
-#GRID_MAIN_SECTION_PART_2_2
-{
-height: 100%;
-width: 100%;
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-}
-
 #GRID_MAIN_SECTION_PART_2_1_1
 {
 height: 100%;
 width: 100%;
 display: flex;
 align-items: center;
-justify-content: start;
+justify-content: center;
 
 }
 
 
 #GRID_MAIN_SECTION_PART_2_1_1 img
 {
-    width: 95%;
-    height: 95%;
+    width: 100%;
+    height: 90%;
 }
 
 
@@ -269,14 +243,28 @@ width: 100%;
 display: flex;
 flex-direction: column;
 justify-content: center;
-align-items: start;
+align-items: center;
+
 
 }
 
 #GRID_MAIN_SECTION_PART_2_1_2 img
 {
-    width: 95%;
-    height: 95%;
+    width: 100%;
+    height: 90%;
+}
+
+
+
+#GRID_MAIN_SECTION_PART_2_2
+{
+height: 100%;
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
 }
 
 
@@ -288,12 +276,13 @@ width: 100%;
 display: flex;
 justify-content: center;
 align-items: center;
+
 }
 
 #GRID_MAIN_SECTION_PART_2_2_1 img
 {
-    height: 95%;
-    width: 95%;
+    height: 90%;
+    width: 100%;
 }
 
 
@@ -305,12 +294,14 @@ width: 100%;
 display: flex;
 align-items: center;
 justify-content: center;
+
 }
 
 #GRID_MAIN_SECTION_PART_2_2_2 img
 {
-    width: 95%;
-    height: 70%;
+    width: 100%;
+    height: 90%;
+    display: flex;
 }
 
 
