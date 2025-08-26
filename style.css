@@ -1,0 +1,322 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+
+#GRID_MAIN_SECTION{
+height: 85vh;
+width: 70%;
+display: flex;
+flex-direction: column;
+justify-content: start;
+align-items: center; 
+color: white;
+font-size: 4vw;
+font-family: Arial, Helvetica, sans-serif;
+border: 5px solid white;
+border-radius: 10px;
+
+}
+
+#GRID_MAIN_SECTION_PART_1{
+
+height: 20%;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+
+
+#GRID_MAIN_SECTION_PART_1 img
+{
+    width: 100%;
+    height: 95%;
+}
+
+
+
+#GRID_MAIN_SECTION_PART_2
+{
+height: 78%;
+width: 95%;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+#GRID_MAIN_SECTION_PART_2_1
+{
+height: 100%;
+width: 70%;
+}
+
+
+#GRID_MAIN_SECTION_PART_2_2
+{
+height: 100%;
+width: 30%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+#GRID_MAIN_SECTION_PART_2_1_1
+{
+height: 65%;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: start;
+
+}
+
+
+#GRID_MAIN_SECTION_PART_2_1_1 img
+{
+    width: 95%;
+    height: 95%;
+}
+
+
+#GRID_MAIN_SECTION_PART_2_1_2
+{
+height: 35%;
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: start;
+
+}
+
+#GRID_MAIN_SECTION_PART_2_1_2 img
+{
+    width: 95%;
+    height: 95%;
+}
+
+
+
+#GRID_MAIN_SECTION_PART_2_2_1
+{
+height: 100%;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+#GRID_MAIN_SECTION_PART_2_2_1 img
+{
+    height: 95%;
+    width: 95%;
+}
+
+
+
+#GRID_MAIN_SECTION_PART_2_2_2
+{
+height: 100%;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+#GRID_MAIN_SECTION_PART_2_2_2 img
+{
+    width: 95%;
+    height: 95%;
+}
+
+
+
+
+
+
+
+
+/* ######################################################################## */
+/* ######################################################################## */
+
+/* MOBILE VERSION */
+
+/* ######################################################################## */
+/* ######################################################################## */
+
+
+
+
+
+@media (max-width: 600px) {
+
+
+    
+body
+{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+
+#GRID_MAIN_SECTION{
+height: auto;
+width: 80%;
+display: flex;
+flex-direction: column;
+justify-content: start;
+align-items: center; 
+color: white;
+font-size: 4vw;
+font-family: Arial, Helvetica, sans-serif;
+border: 5px solid white;
+border-radius: 10px;
+
+}
+
+#GRID_MAIN_SECTION_PART_1{
+
+height: 10vh;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+
+
+#GRID_MAIN_SECTION_PART_1 img
+{
+    width: 100%;
+    height: 95%;
+}
+
+
+
+#GRID_MAIN_SECTION_PART_2
+{
+height: 80vh;
+width: 95%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+#GRID_MAIN_SECTION_PART_2_1
+{
+height: 100%;
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+
+#GRID_MAIN_SECTION_PART_2_2
+{
+height: 100%;
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+#GRID_MAIN_SECTION_PART_2_1_1
+{
+height: 100%;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: start;
+
+}
+
+
+#GRID_MAIN_SECTION_PART_2_1_1 img
+{
+    width: 95%;
+    height: 95%;
+}
+
+
+#GRID_MAIN_SECTION_PART_2_1_2
+{
+height: 100%;
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: start;
+
+}
+
+#GRID_MAIN_SECTION_PART_2_1_2 img
+{
+    width: 95%;
+    height: 95%;
+}
+
+
+
+#GRID_MAIN_SECTION_PART_2_2_1
+{
+height: 100%;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+#GRID_MAIN_SECTION_PART_2_2_1 img
+{
+    height: 95%;
+    width: 95%;
+}
+
+
+
+#GRID_MAIN_SECTION_PART_2_2_2
+{
+height: 100%;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+#GRID_MAIN_SECTION_PART_2_2_2 img
+{
+    width: 95%;
+    height: 70%;
+}
+
+
+
+
+
+
+
+}
